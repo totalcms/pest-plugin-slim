@@ -4,9 +4,9 @@ declare(strict_types=1);
 
 namespace TotalCMS\Slim\Pest;
 
+use Pest\Plugin;
 use TotalCMS\Slim\Test\TestCase;
 use TotalCMS\Slim\Test\TestResponse;
-use Pest\Plugin;
 
 Plugin::uses(TestCase::class);
 
@@ -96,10 +96,6 @@ function post(string $uri, array $data = [], array $headers = []): TestResponse
 /**
  * POST request with file upload.
  *
- * @param string $uri
- * @param string $file
- * @param string $mime
- * @param string $name
  * @param array<string, mixed>  $data
  * @param array<string, string> $headers
  */
