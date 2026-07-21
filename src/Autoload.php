@@ -2,11 +2,11 @@
 
 declare(strict_types=1);
 
-namespace Nekofar\Slim\Pest;
+namespace TotalCMS\Slim\Pest;
 
-use Nekofar\Slim\Test\TestCase;
-use Nekofar\Slim\Test\TestResponse;
 use Pest\Plugin;
+use TotalCMS\Slim\Test\TestCase;
+use TotalCMS\Slim\Test\TestResponse;
 
 Plugin::uses(TestCase::class);
 
@@ -53,6 +53,16 @@ function flushHeaders(): TestCase
 }
 
 /**
+ * Visit the given URI with a HEAD request.
+ *
+ * @param array<string, string> $headers
+ */
+function head(string $uri, array $headers = []): TestResponse
+{
+    return test()->head(...func_get_args());
+}
+
+/**
  * Visit the given URI with a GET request.
  *
  * @param array<string, string> $headers
@@ -81,6 +91,17 @@ function getJson(string $uri, array $headers = []): TestResponse
 function post(string $uri, array $data = [], array $headers = []): TestResponse
 {
     return test()->post(...func_get_args());
+}
+
+/**
+ * POST request with file upload.
+ *
+ * @param array<string, mixed>  $data
+ * @param array<string, string> $headers
+ */
+function postUpload(string $uri, string $file, string $mime, string $name = 'file', array $data = [], array $headers = []): TestResponse
+{
+    return test()->postUpload(...func_get_args());
 }
 
 /**

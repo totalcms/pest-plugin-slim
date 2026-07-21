@@ -1,6 +1,6 @@
 {
-  "name": "nekofar/pest-plugin-slim",
-  "description": "The Pest Slim Plugin",
+  "name": "totalcms/pest-plugin-slim",
+  "description": "The Pest Slim Plugin (maintained fork of nekofar/pest-plugin-slim)",
   "keywords": [
     "php",
     "framework",
@@ -12,40 +12,44 @@
     "slim"
   ],
   "license": "MIT",
+  "authors": [
+    {
+      "name": "Milad Nekofar",
+      "email": "milad@nekofar.com"
+    },
+    {
+      "name": "Joe Workman",
+      "email": "joe@workmanmail.com"
+    }
+  ],
+  "repositories": [
+    {
+      "type": "vcs",
+      "url": "https://github.com/totalcms/slim-test"
+    }
+  ],
   "require": {
     "php": ">=8.1",
-    "nekofar/slim-test": "^3.2",
-    "pestphp/pest": "^2.0",
-    "pestphp/pest-plugin": "^2.0"
-  },
-  "conflict": {
-    "nekofar/slim-test": "<=3.2.0"
+    "pestphp/pest": "^3.0",
+    "pestphp/pest-plugin": "^3.0",
+    "totalcms/slim-test": "^4.0"
   },
   "require-dev": {
-    "nekofar/dev-tools": "^3.1",
     "pestphp/pest-dev-tools": "^2.0",
     "php-di/slim-bridge": "^3.0",
-    "roave/security-advisories": "dev-latest"
+    "roave/security-advisories": "dev-latest",
+    "friendsofphp/php-cs-fixer": "^3.8"
   },
   "config": {
     "preferred-install": "dist",
     "sort-packages": true,
     "allow-plugins": {
-      "composer/installers": true,
-      "dealerdirect/phpcodesniffer-composer-installer": true,
-      "infection/extension-installer": true,
-      "pestphp/pest-plugin": true,
-      "phpstan/extension-installer": true
-    }
-  },
-  "extra": {
-    "branch-alias": {
-      "dev-master": "1.x-dev"
+      "pestphp/pest-plugin": true
     }
   },
   "autoload": {
     "psr-4": {
-      "Nekofar\\Slim\\Pest\\": "src/"
+      "TotalCMS\\Slim\\Pest\\": "src/"
     },
     "files": [
       "src/Autoload.php"
@@ -65,13 +69,6 @@
       "@test:unit"
     ],
     "test:lint": "php-cs-fixer fix -v --dry-run",
-    "test:types": "phpstan analyse --ansi",
     "test:unit": "pest --colors=always"
-  },
-  "funding": [
-    {
-      "type": "custom",
-      "url": "https://ud.me/nekofar.crypto"
-    }
-  ]
+  }
 }

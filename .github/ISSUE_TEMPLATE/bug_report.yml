@@ -5,7 +5,7 @@ title: '[Bug]: '
 labels:
   - bug
 assignees:
-  - nekofar
+  - joeworkman
 
 body:
   - type: textarea

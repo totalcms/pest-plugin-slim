@@ -11,3 +11,5 @@ coverage.xml
 *.swp
 *.swo
 *.bak
+composer.lock
+.phpunit.cache/
