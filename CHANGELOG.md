@@ -2,6 +2,28 @@
 
 All notable changes to this project will be documented in this file.
 
+## [4.0.0] - 2026-07-21
+
+Hard fork of nekofar/pest-plugin-slim, published as `totalcms/pest-plugin-slim`.
+
+### Breaking Changes
+
+- Rename package to `totalcms/pest-plugin-slim`
+- Rename namespace `Nekofar\Slim\Pest` to `TotalCMS\Slim\Pest`
+- Depend on `totalcms/slim-test` ^4.0
+
+### Features
+
+- Support Pest 3
+- Add HEAD request helper (`head()`)
+- Add file-upload testing helpers
+
+### Miscellaneous
+
+- Replace `nekofar/dev-tools` with a direct php-cs-fixer dev dependency
+- Stop committing composer.lock
+- Update repository metadata for the totalcms fork
+
 ## [3.1.6] - 2023-07-23
 
 ### <!-- 07 -->Continuous Integrations

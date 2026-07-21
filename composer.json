@@ -44,16 +44,7 @@
     "preferred-install": "dist",
     "sort-packages": true,
     "allow-plugins": {
-      "composer/installers": true,
-      "dealerdirect/phpcodesniffer-composer-installer": true,
-      "infection/extension-installer": true,
-      "pestphp/pest-plugin": true,
-      "phpstan/extension-installer": true
-    }
-  },
-  "extra": {
-    "branch-alias": {
-      "dev-develop": "4.x-dev"
+      "pestphp/pest-plugin": true
     }
   },
   "autoload": {
@@ -78,7 +69,6 @@
       "@test:unit"
     ],
     "test:lint": "php-cs-fixer fix -v --dry-run",
-    "test:types": "phpstan analyse --ansi",
     "test:unit": "pest --colors=always"
   }
 }
