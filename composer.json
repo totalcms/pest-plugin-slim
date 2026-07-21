@@ -1,6 +1,6 @@
 {
-  "name": "nekofar/pest-plugin-slim",
-  "description": "The Pest Slim Plugin",
+  "name": "totalcms/pest-plugin-slim",
+  "description": "The Pest Slim Plugin (maintained fork of nekofar/pest-plugin-slim)",
   "keywords": [
     "php",
     "framework",
@@ -13,16 +13,20 @@
   ],
   "license": "MIT",
   "repositories": [
-	{ "type": "vcs", "url": "https://github.com/joeworkman-forks/slim-test" }
+    {
+      "type": "vcs",
+      "url": "https://github.com/joeworkman-forks/slim-test"
+    }
   ],
   "require": {
     "php": ">=8.1",
-    "nekofar/slim-test": "dev-develop",
     "pestphp/pest": "^3.0",
-    "pestphp/pest-plugin": "^3.0"
+    "pestphp/pest-plugin": "^3.0",
+    "totalcms/slim-test": "^4.0"
   },
   "conflict": {
-    "nekofar/slim-test": "<=3.2.0"
+    "nekofar/pest-plugin-slim": "*",
+    "nekofar/slim-test": "*"
   },
   "require-dev": {
     "nekofar/dev-tools": "^3.1",
@@ -43,7 +47,7 @@
   },
   "extra": {
     "branch-alias": {
-      "dev-master": "1.x-dev"
+      "dev-develop": "4.x-dev"
     }
   },
   "autoload": {
@@ -70,11 +74,5 @@
     "test:lint": "php-cs-fixer fix -v --dry-run",
     "test:types": "phpstan analyse --ansi",
     "test:unit": "pest --colors=always"
-  },
-  "funding": [
-    {
-      "type": "custom",
-      "url": "https://ud.me/nekofar.crypto"
-    }
-  ]
+  }
 }
