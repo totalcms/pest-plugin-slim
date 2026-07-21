@@ -29,10 +29,10 @@
     "nekofar/slim-test": "*"
   },
   "require-dev": {
-    "nekofar/dev-tools": "^3.1",
     "pestphp/pest-dev-tools": "^2.0",
     "php-di/slim-bridge": "^3.0",
-    "roave/security-advisories": "dev-latest"
+    "roave/security-advisories": "dev-latest",
+    "friendsofphp/php-cs-fixer": "^3.8"
   },
   "config": {
     "preferred-install": "dist",
