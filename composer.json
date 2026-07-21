@@ -15,7 +15,7 @@
   "repositories": [
     {
       "type": "vcs",
-      "url": "https://github.com/joeworkman-forks/slim-test"
+      "url": "https://github.com/totalcms/slim-test"
     }
   ],
   "require": {

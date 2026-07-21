@@ -6,18 +6,19 @@
 [![Tests Status][icon-workflow]][link-workflow]
 [![Coverage Status][icon-coverage]][link-coverage]
 [![License][icon-license]][link-license]
-[![Twitter: nekofar][icon-twitter]][link-twitter]
-[![Donate](https://img.shields.io/badge/donate-nekofar.crypto-a2b9bc?logo=ko-fi&logoColor=white)](https://ud.me/nekofar.crypto)
 
 > This package is a plugin for [Pest PHP](https://pestphp.com).
 The Slim Plugin for Pest gives your basic functionality for testing your API's built by Slim.
+
+> [!NOTE]
+> This is a maintained fork of [nekofar/pest-plugin-slim](https://github.com/nekofar/pest-plugin-slim) paired with [totalcms/slim-test](https://github.com/totalcms/slim-test), published as `totalcms/pest-plugin-slim`.
 
 ## Installation
 
 To get started, install the plugin using composer:
 
 ```bash
-composer require nekofar/pest-plugin-slim --dev
+composer require totalcms/pest-plugin-slim --dev
 ```
 
 
@@ -50,16 +51,14 @@ Please see [CONTRIBUTING](CONTRIBUTING.md) for details.
 The MIT License (MIT). Please see [License File](LICENSE) for more information.
 
 ---
-[icon-packagist]: https://img.shields.io/packagist/v/nekofar/pest-plugin-slim.svg
-[icon-php-version]: https://img.shields.io/packagist/php-v/nekofar/pest-plugin-slim.svg
-[icon-twitter]: https://img.shields.io/badge/follow-%40nekofar-1DA1F2?logo=twitter&style=flat
-[icon-coverage]: https://codecov.io/gh/nekofar/pest-plugin-slim/graph/badge.svg
-[icon-license]: https://img.shields.io/github/license/nekofar/pest-plugin-slim.svg
-[icon-workflow]: https://img.shields.io/github/actions/workflow/status/nekofar/pest-plugin-slim/tests.yml
-[icon-downloads]: https://img.shields.io/packagist/dt/nekofar/pest-plugin-slim
+[icon-packagist]: https://img.shields.io/packagist/v/totalcms/pest-plugin-slim.svg
+[icon-php-version]: https://img.shields.io/packagist/php-v/totalcms/pest-plugin-slim.svg
+[icon-coverage]: https://codecov.io/gh/totalcms/pest-plugin-slim/graph/badge.svg
+[icon-license]: https://img.shields.io/github/license/totalcms/pest-plugin-slim.svg
+[icon-workflow]: https://img.shields.io/github/actions/workflow/status/totalcms/pest-plugin-slim/tests.yml
+[icon-downloads]: https://img.shields.io/packagist/dt/totalcms/pest-plugin-slim
 
-[link-packagist]: https://packagist.org/packages/nekofar/pest-plugin-slim
-[link-twitter]: https://twitter.com/nekofar
-[link-coverage]: https://codecov.io/gh/nekofar/pest-plugin-slim
-[link-license]: https://github.com/nekofar/pest-plugin-slim/blob/master/LICENSE.md
-[link-workflow]: https://github.com/nekofar/pest-plugin-slim/actions/workflows/tests.yml
+[link-packagist]: https://packagist.org/packages/totalcms/pest-plugin-slim
+[link-coverage]: https://codecov.io/gh/totalcms/pest-plugin-slim
+[link-license]: https://github.com/totalcms/pest-plugin-slim/blob/master/LICENSE.md
+[link-workflow]: https://github.com/totalcms/pest-plugin-slim/actions/workflows/tests.yml
