@@ -27,7 +27,7 @@ Requires Slim Framework 4 and PHP 8.1 or newer.
 ## Usage
 
 ```php
-use function Nekofar\Slim\Pest\get;
+use function TotalCMS\Slim\Pest\get;
 
 beforeEach(function (): void {
     $app = require __DIR__ . '/../config/bootstrap.php';

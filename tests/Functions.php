@@ -6,23 +6,23 @@ namespace Tests;
 
 use Fig\Http\Message\StatusCodeInterface;
 
-use function Nekofar\Slim\Pest\delete;
-use function Nekofar\Slim\Pest\deleteJson;
-use function Nekofar\Slim\Pest\get;
-use function Nekofar\Slim\Pest\getJson;
-use function Nekofar\Slim\Pest\head;
-use function Nekofar\Slim\Pest\options;
-use function Nekofar\Slim\Pest\optionsJson;
-use function Nekofar\Slim\Pest\patch;
-use function Nekofar\Slim\Pest\patchJson;
-use function Nekofar\Slim\Pest\post;
-use function Nekofar\Slim\Pest\postJson;
-use function Nekofar\Slim\Pest\put;
-use function Nekofar\Slim\Pest\putJson;
-use function Nekofar\Slim\Pest\withBasicAuth;
-use function Nekofar\Slim\Pest\withHeader;
-use function Nekofar\Slim\Pest\withHeaders;
-use function Nekofar\Slim\Pest\withToken;
+use function TotalCMS\Slim\Pest\delete;
+use function TotalCMS\Slim\Pest\deleteJson;
+use function TotalCMS\Slim\Pest\get;
+use function TotalCMS\Slim\Pest\getJson;
+use function TotalCMS\Slim\Pest\head;
+use function TotalCMS\Slim\Pest\options;
+use function TotalCMS\Slim\Pest\optionsJson;
+use function TotalCMS\Slim\Pest\patch;
+use function TotalCMS\Slim\Pest\patchJson;
+use function TotalCMS\Slim\Pest\post;
+use function TotalCMS\Slim\Pest\postJson;
+use function TotalCMS\Slim\Pest\put;
+use function TotalCMS\Slim\Pest\putJson;
+use function TotalCMS\Slim\Pest\withBasicAuth;
+use function TotalCMS\Slim\Pest\withHeader;
+use function TotalCMS\Slim\Pest\withHeaders;
+use function TotalCMS\Slim\Pest\withToken;
 
 it('can send a head request that exists', function (): void {
     head('/head/true')->assertOk();

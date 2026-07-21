@@ -2,10 +2,10 @@
 
 declare(strict_types=1);
 
-namespace Nekofar\Slim\Pest;
+namespace TotalCMS\Slim\Pest;
 
-use Nekofar\Slim\Test\TestCase;
-use Nekofar\Slim\Test\TestResponse;
+use TotalCMS\Slim\Test\TestCase;
+use TotalCMS\Slim\Test\TestResponse;
 use Pest\Plugin;
 
 Plugin::uses(TestCase::class);

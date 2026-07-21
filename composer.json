@@ -12,6 +12,16 @@
     "slim"
   ],
   "license": "MIT",
+  "authors": [
+    {
+      "name": "Milad Nekofar",
+      "email": "milad@nekofar.com"
+    },
+    {
+      "name": "Joe Workman",
+      "email": "joe@workmanmail.com"
+    }
+  ],
   "repositories": [
     {
       "type": "vcs",
@@ -23,10 +33,6 @@
     "pestphp/pest": "^3.0",
     "pestphp/pest-plugin": "^3.0",
     "totalcms/slim-test": "^4.0"
-  },
-  "conflict": {
-    "nekofar/pest-plugin-slim": "*",
-    "nekofar/slim-test": "*"
   },
   "require-dev": {
     "pestphp/pest-dev-tools": "^2.0",
@@ -52,7 +58,7 @@
   },
   "autoload": {
     "psr-4": {
-      "Nekofar\\Slim\\Pest\\": "src/"
+      "TotalCMS\\Slim\\Pest\\": "src/"
     },
     "files": [
       "src/Autoload.php"
