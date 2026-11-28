@@ -22,7 +22,7 @@ composer require totalcms/pest-plugin-slim --dev
 ```
 
 
-Requires Slim Framework 4 and PHP 8.1 or newer.
+Requires Slim Framework 4, Pest 5 and PHP 8.4.1 or newer. For Pest 3 and PHP 8.1 to 8.3, use version 4.
 
 ## Usage
 

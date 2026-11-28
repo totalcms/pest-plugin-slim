@@ -29,13 +29,13 @@
     }
   ],
   "require": {
-    "php": ">=8.1",
-    "pestphp/pest": "^3.0",
-    "pestphp/pest-plugin": "^3.0",
-    "totalcms/slim-test": "^4.0"
+    "php": ">=8.4.1",
+    "pestphp/pest": "^5.0",
+    "pestphp/pest-plugin": "^5.0",
+    "totalcms/slim-test": "^5.0"
   },
   "require-dev": {
-    "pestphp/pest-dev-tools": "^2.0",
+    "pestphp/pest-dev-tools": "^5.0",
     "php-di/slim-bridge": "^3.0",
     "roave/security-advisories": "dev-latest",
     "friendsofphp/php-cs-fixer": "^3.8"

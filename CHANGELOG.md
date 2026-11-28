@@ -2,6 +2,16 @@
 
 All notable changes to this project will be documented in this file.
 
+## [5.0.0] - Unreleased
+
+### Breaking Changes
+
+- Require PHP 8.4.1 or newer (was 8.1)
+- Require Pest 5 (was 3), and with it PHPUnit 13
+- Depend on `totalcms/slim-test` ^5.0
+
+No source changes: the request helpers are the same as in 4.0.0. Projects on Pest 3 stay on 4.x.
+
 ## [4.0.0] - 2026-07-21
 
 Hard fork of nekofar/pest-plugin-slim, published as `totalcms/pest-plugin-slim`.
