@@ -3,9 +3,14 @@ parameters:
     paths:
         - src
 
-    checkMissingIterableValueType: true
-    checkGenericClassInNonGenericObjectType: false
     reportUnmatchedIgnoredErrors: true
 
     ignoreErrors:
         - '#^Call to an undefined method Pest\\PendingCalls\\TestCall\\|Pest\\Support\\HigherOrderTapProxy::#'
+        # test() hands back Pest's proxy to the running test case, and what a
+        # call on a proxy returns is unknown to PHPStan. Each function here
+        # forwards to the TestCase method of the same name, which returns what
+        # the function declares.
+        -
+            identifier: return.type
+            path: src/Autoload.php
